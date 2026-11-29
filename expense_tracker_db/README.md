@@ -1,9 +1,18 @@
-# Expense Tracker
+# Expense Tracker APP
 
-This project consists is a console app that lets you enter, filter, and print expenses, save and open them as JSON files, and export them to CSV for Microsoft Excel. Files are saved in the data folder.
+IT 566-A, Chapters 23 and 24. A console app to enter, filter, and print expenses. Expenses can be saved to and opened from a JSON file, a MySQL database, or both, and exported to CSV for Microsoft Excel.
+
+## Setup
+
+1. Start MySQL in MAMP.
+2. Install packages: `./build.sh --install`
+3. Create the database: `./build.sh --initdb`
 
 ## Run
 
-From the expense_tracker folder:
+`./build.sh --runmain`
 
-`python src/main.py`
+## Database Scripts
+
+- `./build.sh --dropdb` drops the database and user
+- `./build.sh --createdb` creates the database, user, tables, and test data.

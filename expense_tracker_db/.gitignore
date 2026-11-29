@@ -1,0 +1,11 @@
+# Virtual environment and Python bytecode
+.venv/
+__pycache__/
+
+# Logs and saved expense files
+logs/
+database/logs/
+data/
+
+# Editor settings
+.vscode/
