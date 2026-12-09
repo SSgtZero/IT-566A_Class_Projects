@@ -44,5 +44,5 @@ class FilePersistence(ApplicationBase):
         """Write expenses to a CSV file that Excel can open."""
         with open(file_path, 'w', newline='', encoding='utf-8-sig') as f:
             writer = csv.DictWriter(f, fieldnames=self.FIELDNAMES)
-            writer.writerheader()
+            writer.writeheader()
             writer.writerows([e.to_dict() for e in expenses]) 
